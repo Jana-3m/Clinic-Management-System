@@ -1,0 +1,3 @@
+jana 20 janam F -1 1 -1 -1 -1
+jana2 12 jana2m F -1 -1 1 -1 -1
+jana3 5 jana3m F 1 -1 -1 1 1
