@@ -1,7 +1,8 @@
 # Clinic Management System (C)
 
-This is a **Clinic Management System** implemented in **C**, designed to simulate a simple hospital/clinic appointment system.  
-It features **Admin Mode** for staff and **User Mode** for patients, with data persistence using text files.
+This is a **Clinic Management System** implemented in **C**, designed to simulate a simple hospital/clinic appointment system.
+It features **Admin Mode** for staff and **User Mode** for patients.
+It makes use of linked lists to load and store patient's data during run time, with data persistence using text files.
 
 ---
 
@@ -44,3 +45,4 @@ It features **Admin Mode** for staff and **User Mode** for patients, with data p
 ├── Clinic Management System.c
 ├── users.txt    
 └── README.md
+
